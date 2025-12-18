@@ -245,10 +245,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-- **Author**: [Your Name]
-- **Email**: [your.email@example.com]
-- **LinkedIn**: [Your LinkedIn]
-- **GitHub**: [Your GitHub]
+- **Author**: [Rahma Ezzat]
+- **Email**: [rahmaezzat064@gmail.com]
+- **LinkedIn**: [https://www.linkedin.com/in/rahma-ezzat-580609236/]
+
 
 ## 🌟 Star History
 
@@ -263,3 +263,4 @@ If you find this project useful, please consider giving it a star ⭐
 [Report Bug](https://github.com/yourusername/academic-research-assistant/issues) • [Request Feature](https://github.com/yourusername/academic-research-assistant/issues)
 
 </div>
+
