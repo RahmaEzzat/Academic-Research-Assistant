@@ -6,8 +6,9 @@ markdown==3.5.1
 reportlab==4.0.7
 beautifulsoup4==4.12.2
 lxml
-Pillow==10.1.0
+Pillow
 arabic-reshaper==3.0.0
 python-bidi==0.4.2
 groq
+
 
